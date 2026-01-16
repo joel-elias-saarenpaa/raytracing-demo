@@ -19,3 +19,4 @@
 *.ico filter=lfs diff=lfs merge=lfs -text
 *.rc filter=lfs diff=lfs merge=lfs -text
 *.m filter=lfs diff=lfs merge=lfs -text
+*.clang-format filter=lfs diff=lfs merge=lfs -text
