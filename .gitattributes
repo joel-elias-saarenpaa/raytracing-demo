@@ -224,3 +224,4 @@
 /ext/assimp_6.0.4/test/models/glTF2/glTF-Asset-Generator/LICENSE filter=lfs diff=lfs merge=lfs -text
 *.PNG filter=lfs diff=lfs merge=lfs -text
 *.xcf filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
